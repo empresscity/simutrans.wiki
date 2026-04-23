@@ -1,4 +1,4 @@
-|credit_per_MWs|cst_kw_per_credit|
+|credit_per_MWs<br>(1MWで○クレジット得る)|cst_kw_per_credit<br>(1クレジット得るのに○kW)|
 | - | --- |
 | 2 | 512 |
 | 3 | 341 |
